@@ -1,0 +1,9 @@
+MNIST
+build
+docs
+*.bin
+*.csv
+*.o
+*.d
+*.out
+*.xyz
